@@ -56,9 +56,6 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  /// ===============================
-  /// LIST VIEW
-  /// ===============================
   Widget buildListView(BuildContext context) {
     return ListView.builder(
       itemCount: travelData.length,
@@ -88,9 +85,6 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  /// ===============================
-  /// GRID VIEW
-  /// ===============================
   Widget buildGridView(BuildContext context) {
     return GridView.builder(
       padding: const EdgeInsets.all(10),
@@ -143,9 +137,6 @@ class HomePage extends StatelessWidget {
   }
 }
 
-/// ===================================
-/// HALAMAN DETAIL
-/// ===================================
 class DetailPage extends StatelessWidget {
   final String title;
   final String image;
